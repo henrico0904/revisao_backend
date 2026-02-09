@@ -1,6 +1,6 @@
 import express from 'express';
 import 'dotenv/config';
-import exemplosRoutes from './routes/foodRoutes.js';
+import foodRoutes from './routes/foodRoutes.js';
 
 const app = express();
 app.use(express.json());

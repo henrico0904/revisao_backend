@@ -60,7 +60,7 @@ export const getById = async (req, res) => {
 
         const data = await model.findById(id);
         if (!data) {
-            return res.status(404).json({ error: 'Registro não encontrado.' });
+            return res.status(404).json({ error: 'ID não encontrado.' });
         }
         res.json({ data });
     } catch (error) {
